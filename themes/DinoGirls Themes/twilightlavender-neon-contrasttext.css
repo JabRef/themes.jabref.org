@@ -75,8 +75,8 @@
         -color-scrollbar-thumb: derive(derive(#ebebeb, -5%), -30%);
         -color-scrollbar-track: derive(derive(#ebebeb, 95%), -10%);
         -color-tooltip-bg: #C6A5F3;
-        -color-drag-target: #C6A5F3;
-        -color-drag-target-hover: derive(#C6A5F3, 80%);
+        -color-drag-target: #8D4AE8;
+        -color-drag-target-hover: derive(#8D4AE8, 80%);
         -color-badge-bg: derive(#dddddd, -50%);
     }
 }
