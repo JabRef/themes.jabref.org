@@ -51,7 +51,7 @@
         -color-bg-search: derive(#ebebeb, 80%);
         -color-bg-sidepane: #dddddd;
         -color-fg-default: #000;
-        -color-fg-muted: #7d8591;
+        -color-fg-muted: #2F3640;
         -color-fg-emphasis: #ffffff;
         -color-border-light: derive(#ebebeb, -5%);
         -color-border-muted: derive(-fx-color, -5%);
