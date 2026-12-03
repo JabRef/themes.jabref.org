@@ -57,10 +57,10 @@
         -color-border-muted: derive(-fx-color, -5%);
         -color-accent: #9457EB;
         -color-link: #9457EB;
-        -color-accent-subtle: #39FF14;
-        -color-selection: #39FF14;
+        -color-accent-subtle: #C6A5F3;
+        -color-selection: #C6A5F3;
         -color-button: transparent;
-        -color-button-default: derive(#39FF14, 50%);
+        -color-button-default: derive(#C6A5F3, 50%);
         -color-button-hover: #CBB5EB;
         -color-button-pressed: #0002;
         -color-overlay-hover: #0001;
@@ -74,9 +74,9 @@
         -color-syntax-keyword: #7559C2;
         -color-scrollbar-thumb: derive(derive(#ebebeb, -5%), -30%);
         -color-scrollbar-track: derive(derive(#ebebeb, 95%), -10%);
-        -color-tooltip-bg: #39FF14;
-        -color-drag-target: #7559C2;
-        -color-drag-target-hover: derive(#7559C2, 80%);
+        -color-tooltip-bg: #C6A5F3;
+        -color-drag-target: #8D4AE8;
+        -color-drag-target-hover: derive(#8D4AE8, 80%);
         -color-badge-bg: derive(#dddddd, -50%);
     }
 }
