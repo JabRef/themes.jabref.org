@@ -1280,7 +1280,7 @@ Text {
 .combo-box > .list-cell {
     -fx-background-color: transparent;
     -fx-text-fill: -color-fg-default;
-    -fx-padding: 8px 12px 8px 12px;
+    -fx-padding: 5px 12px 5px 12px;
     -fx-graphic-text-gap: 6px;
 }
 .combo-box.small > .list-cell {
@@ -1312,7 +1312,7 @@ Text {
     -fx-cell-size: 0;
     -fx-background-color: -color-bg-default;
     -fx-background-radius: 4px, 3px;
-    -fx-padding: 8px 12px 8px 12px;
+    -fx-padding: 2px 12px 2px 12px;
     -fx-graphic-text-gap: 6px;
     -fx-text-fill: -color-fg-default;
 }
