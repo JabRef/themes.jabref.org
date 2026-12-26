@@ -7,8 +7,9 @@ The light variant combines warm parchment tones with subdued
 amber accents, while the dark variant uses soft charcoal
 backgrounds and warm highlights.
 
-Ember supports Light, Dark and Follow system settings and
-preserves the user's interface and source editor font preferences.
+Ember supports Light, Dark and Follow system settings.
+It uses Roboto for the interface and Cascadia Code for the
+source editor, with system font fallbacks when unavailable.
 
 ## Light mode
 
