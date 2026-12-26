@@ -16,7 +16,7 @@ preserves the user's interface and source editor font preferences.
 
 ## Dark mode
 
-![Ember Light](/themes/Ember/Ember_dark.png)
+![Ember Dark](/themes/Ember/Ember_dark.png)
 
 ## Author
 
