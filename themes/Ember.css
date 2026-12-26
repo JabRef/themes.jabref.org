@@ -1,0 +1,174 @@
+/* Ember for JabRef 6 — light and dark colour schemes
+   Created by Pantelis Kazakis.
+   Select this single CSS file as a Custom theme in JabRef 6, then set
+   the colour scheme to Light, Dark or Follow system.
+   Uses JabRef 6 -color-* tokens (not deprecated JabRef 5 -jr-* tokens).
+*/
+
+@media (prefers-color-scheme: light) {
+    .root {
+    /* Original Ember Light parchment palette */
+    -color-bg-primary: #e4d9c5;
+    -color-bg-secondary: #f0e8d8;
+    -color-bg-tertiary: #e4d9c5;
+    -color-bg-overlay: #f0e8d8;
+    -color-bg-alt: #e4d9c5;
+    -color-bg-search: #f0e8d8;
+    -color-bg-sidepane: #e4d9c5;
+
+    /* Brown type, with a deeper amber for legible accent text */
+    -color-fg-default: #2e2418;
+    -color-fg-muted: #6b5c48;
+    -color-fg-subtle: #6b5c48;
+    -color-fg-emphasis: #2e2418;
+    -color-border-light: #c8baa8;
+    -color-border-strong: #9c8b78;
+    -color-border-muted: #c8baa8;
+    -color-accent: #7e5f1b;
+    -color-accent-subtle: #b8bb26;
+    -color-link: #7e5f1b;
+    -color-link-hover: #6b5c48;
+
+    /* Soft taupe selection improves readability on parchment. */
+    -color-selection: #c8baa8;
+    -color-selection-inactive: #d8cebb;
+    -color-button: transparent;
+    -color-button-hover: #0001;
+    -color-button-pressed: #0002;
+    -color-button-default: #b8bb26;
+    -color-overlay-hover: #0001;
+    -color-overlay-armed: #0002;
+
+    /* Original Ember status colours */
+    -color-success: #27ae60;
+    -color-success-emphasis: #2ecc71;
+    -color-warning: #ca6f1e;
+    -color-warning-subtle: rgba(202, 111, 30, 0.25);
+    -color-danger: #c0392b;
+    -color-danger-emphasis: #e74c3c;
+    -color-danger-subtle: rgba(192, 57, 43, 0.25);
+    -color-info: #2980b9;
+    -color-info-subtle: rgba(41, 128, 185, 0.17);
+
+    /* Source editor palette */
+    -color-syntax-keyword: #8e44ad;
+    -color-syntax-tag: #c0392b;
+    -color-syntax-attribute: #8e44ad;
+    -color-syntax-string: #276c3d;
+    -color-syntax-comment: #6b5c48;
+    -color-syntax-punctuation: #6b5c48;
+    -color-bibtex-keyword: #216a9d;
+
+    -color-scrollbar-thumb: #b0a090;
+    -color-scrollbar-track: #f0e8d8;
+    -color-tooltip-bg: #e4d9c5;
+    -color-drag-target: #b8bb26;
+    -color-drag-target-hover: #c9a84c;
+    -color-badge-bg: #c8baa8;
+    -color-badge-selected-fg: #2e2418;
+    -color-scrim: rgba(46, 36, 24, 0.7);
+    -color-shadow: rgba(46, 36, 24, 0.45);
+    -color-shadow-subtle: rgba(46, 36, 24, 0.12);
+    }
+
+    #previewBody {
+        background-color: #f0e8d8;
+        color: #2e2418;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .root {
+    /* Original Ember Dark charcoal palette */
+    -color-bg-primary: #2a2826;
+    -color-bg-secondary: #242220;
+    -color-bg-tertiary: #2a2826;
+    -color-bg-overlay: #332f2c;
+    -color-bg-alt: #2a2826;
+    -color-bg-search: #242220;
+    -color-bg-sidepane: #2a2826;
+
+    /* Warm cream text and gold accents */
+    -color-fg-default: #e8dcc8;
+    -color-fg-muted: #d4c9b8;
+    -color-fg-subtle: #9c8f80;
+    -color-fg-emphasis: #e8dcc8;
+    -color-border-light: #5c524a;
+    -color-border-strong: #9c8f80;
+    -color-border-muted: #181614;
+    -color-accent: #c9a84c;
+    -color-accent-subtle: #5c4a25;
+    -color-link: #c9a84c;
+    -color-link-hover: #e8dcc8;
+
+    -color-selection: #59482b;
+    -color-selection-inactive: #3a3530;
+    -color-button: transparent;
+    -color-button-hover: #fff1;
+    -color-button-pressed: #fff2;
+    -color-button-default: #5c4a25;
+    -color-overlay-hover: #fff1;
+    -color-overlay-armed: #fff2;
+
+    /* Original Ember status colours */
+    -color-success: #27ae60;
+    -color-success-emphasis: #2ecc71;
+    -color-warning: #ca6f1e;
+    -color-warning-subtle: rgba(202, 111, 30, 0.25);
+    -color-danger: #c0392b;
+    -color-danger-emphasis: #e74c3c;
+    -color-danger-subtle: rgba(192, 57, 43, 0.25);
+    -color-info: #3498db;
+    -color-info-subtle: rgba(52, 152, 219, 0.20);
+
+    /* Source editor palette */
+    -color-syntax-keyword: #c59ce3;
+    -color-syntax-tag: #e74c3c;
+    -color-syntax-attribute: #c59ce3;
+    -color-syntax-string: #6fd09b;
+    -color-syntax-comment: #9c8f80;
+    -color-syntax-punctuation: #d4c9b8;
+    -color-bibtex-keyword: #88bde0;
+
+    -color-scrollbar-thumb: #5c524a;
+    -color-scrollbar-track: #181614;
+    -color-tooltip-bg: #3a3530;
+    -color-drag-target: #5c4a25;
+    -color-drag-target-hover: #80632d;
+    -color-badge-bg: #5c524a;
+    -color-badge-selected-fg: #e8dcc8;
+    -color-scrim: rgba(0, 0, 0, 0.72);
+    -color-shadow: rgba(0, 0, 0, 0.7);
+    -color-shadow-subtle: rgba(0, 0, 0, 0.30);
+    }
+
+    #previewBody {
+        background-color: #242220;
+        color: #e8dcc8;
+    }
+}
+
+/* Typography remains faithful to the uploaded Ember themes.
+   Roboto and Cascadia Code are optional local fonts: JavaFX substitutes a
+   system font if either is not installed. No font files are distributed. */
+.root {
+    -fx-font-family: "Roboto";
+}
+
+.code-area .text {
+    -fx-font-family: "Cascadia Code";
+    -fx-font-size: 15px;
+}
+
+/* Keep BibTeX citation keys in Ember amber rather than JabRef's default green.
+   The extra .root selector overrides JabRef's later-loaded base stylesheet. */
+.root .bibtex-code-area .bibtex-key {
+    -fx-fill: -color-accent !important;
+}
+
+/* Match BibTeX source selection to the reference-table selection.
+   JabRef 6 normally draws .code-area .selection using -color-accent-subtle.
+   Higher specificity ensures this override works with the base stylesheet. */
+.root .code-area .selection {
+    -fx-fill: -color-selection;
+}
